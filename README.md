@@ -90,7 +90,7 @@ If you want to test the script on all supported installations in one go, just ru
 vagrant up
 ```
 
-If you only want to test a specific distribution, you can run the following.
+If you only want to test a specific distribution, you can run the following command.
 
 ```bash
 vagrant up <name>
